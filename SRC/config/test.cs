@@ -19,7 +19,7 @@ public class TextProcessor
         };
     }
 
-    public string Summarize(string text, int n = 3)
+    public string summarize(string text, int n = 3)
     {
         var sentences = sentSplit
             .Split(text)
